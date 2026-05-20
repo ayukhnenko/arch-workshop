@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Project Vision"
+  short_description: "Helps fill project Vision cards"
+  default_prompt: "Use $create-project-vision to help me fill a project Vision card."
